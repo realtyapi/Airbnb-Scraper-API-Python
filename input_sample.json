@@ -1,0 +1,99 @@
+{
+  "_instructions": "Copy this file to input.json and fill in your data. Only include the sections you need.",
+
+  "autocomplete_queries": [
+    "paris",
+    "tokyo",
+    "new york"
+  ],
+
+  "search_homes_destinations": [
+    {
+      "destination": "toronto, canada",
+      "check_in": "2025-06-01",
+      "check_out": "2025-06-07",
+      "adults": 2,
+      "bedrooms": 2,
+      "type_of_place": "Entire_home",
+      "price_max": 300
+    },
+    {
+      "destination": "paris, france",
+      "check_in": "2025-07-01",
+      "check_out": "2025-07-05",
+      "adults": 1,
+      "property_type": "Flat"
+    },
+    "london, uk",
+    "tokyo, japan"
+  ],
+
+  "search_homes_coordinates": [
+    {
+      "ne_lat": "44.029433",
+      "ne_lng": "-79.317392",
+      "sw_lat": "43.824096",
+      "sw_lng": "-79.498301",
+      "check_in": "2025-06-01",
+      "check_out": "2025-06-07"
+    }
+  ],
+
+  "search_homes_place_ids": [
+    "ChIJpTvG15DL1IkRd8S0KlBVNTI"
+  ],
+
+  "search_homes_categories": [
+    "Tag:4104",
+    "Tag:8522"
+  ],
+
+  "search_exp_destinations": [
+    {
+      "destination": "toronto, canada",
+      "experience_type": "art, cooking"
+    },
+    "paris, france"
+  ],
+
+  "search_exp_place_ids": [
+    "ChIJpTvG15DL1IkRd8S0KlBVNTI"
+  ],
+
+  "search_services": [
+    {
+      "destination": "toronto, canada",
+      "check_in": "2025-06-01",
+      "check_out": "2025-06-07",
+      "type_of_service": "Photography"
+    }
+  ],
+
+  "home_listing_ids": [
+    {
+      "stay_listing_id": "RGVtYW5kU3RheUxpc3Rpbmc6MTI1NTc2NzAzNTg2MDMzMTgxOQ==",
+      "check_in": "2025-06-01",
+      "check_out": "2025-06-07"
+    }
+  ],
+
+  "home_product_ids": [
+    "868126372367701281"
+  ],
+
+  "experience_listing_ids": [
+    "QWN0aXZpdHlMaXN0aW5nOjMxMDk1ODQ="
+  ],
+
+  "experience_availability": [
+    {
+      "experience_listing_id": "QWN0aXZpdHlMaXN0aW5nOjMxMDk1ODQ=",
+      "start_date": "2025-06-01",
+      "end_date": "2025-06-30"
+    }
+  ],
+
+  "service_listing_ids": [
+    "QWN0aXZpdHlMaXN0aW5nOjYwNjcyNzE="
+  ]
+}
